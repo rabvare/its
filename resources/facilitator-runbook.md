@@ -1,0 +1,37 @@
+# Facilitator Runbook
+
+Keep it light. Demo more than you lecture. Let silences happen while people try things.
+
+## Before Day 1
+- [ ] Confirm Claude **Sonnet 4.6** + **Opus 4.8** are selectable on every participant's Cursor (check the channel for everyone's smoke-test screenshot).
+- [ ] Paste live video/setup links into `pre-work-and-videos.md`.
+- [ ] Confirm the 2 panelists + moderator; share the panel guide (Teaching-Plan §6) with them.
+- [ ] Pre-run every project's setup yourself on a clean machine.
+
+## Per-day setup
+- [ ] Big screen mirrors *your* Cursor. Increase font size (Cmd/Ctrl + `=`).
+- [ ] Have the project pack open and a fresh terminal ready.
+- [ ] Keep `prompt-cheatsheet.md` and `CLAUDE.md.template` open in tabs to reference live.
+
+## Live-demo discipline (so people can follow)
+- Narrate the *prompt*, not just the result: "Notice I gave it the error text and asked for a plan first."
+- Always **review the diff out loud** before accepting. Model the "you're the pilot" mindset.
+- When the model is wrong (it will be), don't hide it — debug it live. That's the most valuable moment.
+
+## Common failure modes & fixes
+| Symptom | Fix |
+|---|---|
+| `uvicorn: command not found` | Virtualenv not activated. `source .venv/bin/activate` then reinstall reqs. |
+| `/docs` page blank / connection refused | Server not running, or wrong folder. Run from `common-expense-tracker/`. |
+| Claude models greyed out in Cursor | Account/billing seat issue — fix before the session, not during. |
+| Participant overwhelmed by a huge AI diff | Teach "smallest change" + Plan mode; revert and ask again with tighter constraints. |
+| Notebook kernel errors (DS path) | `pip install -r requirements.txt` in the ds-path venv; select the right kernel in Cursor. |
+
+## Day 3 path mentoring
+- One mentor per path (SWE / DS / QA), floating.
+- Nudge people to **ask the model to explain** rather than blindly accept.
+- Save the last 25 min for share-back — protect it; it's where the interview story gets rehearsed.
+
+## Pacing reminders
+- This is **not** an intense bootcamp. If a block runs long, cut scope, not breaks.
+- Every participant should leave Day 3 with *something that runs* in their path. Prioritize that over "finishing all TODOs."

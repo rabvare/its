@@ -1,0 +1,25 @@
+# CLAUDE.md — Project Rules (starter template)
+
+> Drop this file at the root of any project. Cursor/Claude reads it as standing instructions.
+> Edit it to match you and your project. Keep it short — rules you don't follow are noise.
+
+## Who I am
+- I'm a beginner / career-changer learning to code with AI. Explain your changes simply.
+- When you use a non-obvious concept, add a one-line "why" so I learn.
+
+## How to work with me
+- For anything non-trivial, **show a short plan first**, then wait or proceed step by step.
+- Make the **smallest change that solves the problem.** Don't refactor unrelated code.
+- After editing, tell me **what you changed and how to test it** (the command to run).
+- If something is ambiguous, **ask me** instead of guessing.
+
+## Project conventions
+- Language: Python 3.11+. Style: clear and simple over clever.
+- Don't add new dependencies without telling me why.
+- Don't change the database schema or delete data files.
+- Keep functions small; add a short docstring to new functions.
+
+## Things to never do
+- Never invent API endpoints, file paths, or library functions — if unsure, say so.
+- Never paste secrets/keys into code.
+- Never make large multi-file rewrites without showing a plan first.

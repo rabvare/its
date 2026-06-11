@@ -1,0 +1,86 @@
+id,date,category,merchant,amount,type
+1,2026-04-01,Income,Employer Payroll,2311.54,income
+2,2026-04-02,Dining,Chipotle,-15.26,expense
+3,2026-04-02,Groceries,Migros,-77.0,expense
+4,2026-04-06,Dining,Starbucks,-37.18,expense
+5,2026-04-07,Dining,Pizza Place,-38.64,expense
+6,2026-04-07,Health,Pharmacy,-70.7,expense
+7,2026-04-07,Dining,Pizza Place,-25.69,expense
+8,2026-04-08,Dining,Local Cafe,-13.31,expense
+9,2026-04-09,Groceries,Whole Foods,-103.99,expense
+10,2026-04-09,Entertainment,Cinema,-41.51,expense
+11,2026-04-09,Shopping,Best Buy,-111.88,expense
+12,2026-04-10,Groceries,Whole Foods,-102.09,expense
+13,2026-04-10,Entertainment,Cinema,-31.4,expense
+14,2026-04-10,Shopping,Amazon,-18.71,expense
+15,2026-04-11,Health,Dentist,-88.82,expense
+16,2026-04-12,Health,Pharmacy,-40.41,expense
+17,2026-04-13,Shopping,IKEA,-40.9,expense
+18,2026-04-13,Transport,Metro Card,-31.15,expense
+19,2026-04-13,Shopping,Amazon,-125.73,expense
+20,2026-04-14,Entertainment,Spotify,-13.19,expense
+21,2026-04-15,Transport,Metro Card,-31.75,expense
+22,2026-04-15,Health,Pharmacy,-28.32,expense
+23,2026-04-15,Groceries,Whole Foods,-57.12,expense
+24,2026-04-17,Entertainment,Cinema,-15.36,expense
+25,2026-04-18,Utilities,Phone Bill,-57.14,expense
+26,2026-04-18,Dining,Chipotle,-46.74,expense
+27,2026-04-18,Entertainment,Cinema,-38.87,expense
+28,2026-04-19,Entertainment,Steam,-21.93,expense
+29,2026-04-19,Dining,Pizza Place,-12.73,expense
+30,2026-04-19,Groceries,Migros,-31.05,expense
+31,2026-04-20,Health,Clinic,-57.71,expense
+32,2026-04-21,Utilities,Phone Bill,-103.49,expense
+33,2026-04-21,Entertainment,Netflix,-35.93,expense
+34,2026-04-21,Groceries,Whole Foods,-95.7,expense
+35,2026-04-22,Groceries,Whole Foods,-60.65,expense
+36,2026-04-22,Utilities,Electric Co,-154.46,expense
+37,2026-04-23,Entertainment,Spotify,-28.34,expense
+38,2026-04-23,Groceries,Whole Foods,-103.38,expense
+39,2026-04-24,Dining,Local Cafe,-47.65,expense
+40,2026-04-26,Utilities,Electric Co,-53.42,expense
+41,2026-04-26,Transport,Shell Gas,-13.06,expense
+42,2026-04-27,Entertainment,Netflix,-9.77,expense
+43,2026-04-28,Health,Pharmacy,-88.24,expense
+44,2026-04-28,Entertainment,Spotify,-11.65,expense
+45,2026-04-28,Utilities,Water Dept,-71.81,expense
+46,2026-04-29,Dining,Chipotle,-45.07,expense
+47,2026-04-29,Utilities,Internet ISP,-92.57,expense
+48,2026-04-29,Entertainment,Steam,-11.32,expense
+49,2026-04-30,Groceries,Whole Foods,-17.21,expense
+50,2026-05-01,Income,Employer Payroll,2243.14,income
+51,2026-05-01,Groceries,Migros,-89.32,expense
+52,2026-05-03,Groceries,Migros,-105.26,expense
+53,2026-05-05,Transport,Lyft,-12.0,expense
+54,2026-05-06,Shopping,Best Buy,-56.17,expense
+55,2026-05-07,Health,Clinic,-25.23,expense
+56,2026-05-07,Groceries,Trader Joes,-52.2,expense
+57,2026-05-07,Utilities,Phone Bill,-143.66,expense
+58,2026-05-11,Shopping,IKEA,-162.11,expense
+59,2026-05-11,Groceries,BIM,-35.12,expense
+60,2026-05-11,Entertainment,Steam,-12.17,expense
+61,2026-05-12,Transport,Lyft,-13.49,expense
+62,2026-05-14,Health,Pharmacy,-14.05,expense
+63,2026-05-14,Entertainment,Netflix,-48.64,expense
+64,2026-05-14,Health,Gym,-23.3,expense
+65,2026-05-15,Utilities,Water Dept,-143.76,expense
+66,2026-05-15,Groceries,BIM,-54.79,expense
+67,2026-05-15,Utilities,Internet ISP,-151.18,expense
+68,2026-05-16,Transport,Lyft,-32.26,expense
+69,2026-05-16,Shopping,Best Buy,-39.41,expense
+70,2026-05-16,Transport,Metro Card,-43.69,expense
+71,2026-05-18,Groceries,Migros,-76.34,expense
+72,2026-05-18,Entertainment,Spotify,-8.5,expense
+73,2026-05-20,Groceries,Migros,-85.9,expense
+74,2026-05-21,Utilities,Electric Co,-152.99,expense
+75,2026-05-22,Entertainment,Netflix,-33.25,expense
+76,2026-05-23,Shopping,IKEA,-187.59,expense
+77,2026-05-23,Dining,Local Cafe,-20.41,expense
+78,2026-05-23,Utilities,Water Dept,-120.6,expense
+79,2026-05-24,Utilities,Internet ISP,-151.48,expense
+80,2026-05-24,Groceries,Migros,-63.12,expense
+81,2026-05-27,Entertainment,Cinema,-11.83,expense
+82,2026-05-28,Groceries,BIM,-53.8,expense
+83,2026-05-28,Dining,Pizza Place,-51.35,expense
+84,2026-05-29,Entertainment,Netflix,-35.39,expense
+85,2026-05-29,Entertainment,Cinema,-47.0,expense
