@@ -19,7 +19,14 @@ git --version
 ```
 
 ## 3. Get the bootcamp project pack
-You were given this folder (`IT-Society-Bootcamp-AI-Week5`). Put it somewhere easy, e.g. your Desktop.
+Clone the repo (everything for the week lives here):
+
+```bash
+git clone https://github.com/osozero/it-society-bootcamp-ai-week.git
+cd it-society-bootcamp-ai-week
+```
+
+Open this folder in Cursor (**File → Open Folder**).
 
 ## 4. Smoke test (proves your environment works)
 Open a terminal **inside** `projects/common-expense-tracker` and run:

@@ -27,11 +27,11 @@ Keep it light. Demo more than you lecture. Let silences happen while people try 
 | Participant overwhelmed by a huge AI diff | Teach "smallest change" + Plan mode; revert and ask again with tighter constraints. |
 | Notebook kernel errors (DS path) | `pip install -r requirements.txt` in the ds-path venv; select the right kernel in Cursor. |
 
-## Day 3 path mentoring
+## Day 2 path mentoring
 - One mentor per path (SWE / DS / QA), floating.
 - Nudge people to **ask the model to explain** rather than blindly accept.
 - Save the last 25 min for share-back — protect it; it's where the interview story gets rehearsed.
 
 ## Pacing reminders
 - This is **not** an intense bootcamp. If a block runs long, cut scope, not breaks.
-- Every participant should leave Day 3 with *something that runs* in their path. Prioritize that over "finishing all TODOs."
+- Every participant should leave Day 2 with *something that runs* in their path. Prioritize that over "finishing all TODOs."
