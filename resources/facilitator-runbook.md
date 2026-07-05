@@ -3,13 +3,13 @@
 Keep it light. Demo more than you lecture. Let silences happen while people try things.
 
 ## Before Day 1
-- [ ] Confirm Claude **Sonnet 4.6** + **Opus 4.8** are selectable on every participant's Cursor (check the channel for everyone's smoke-test screenshot).
+- [ ] Confirm Claude **Sonnet 4.6** + **Opus 4.8** are selectable on every participant's Antigravity (check the channel for everyone's smoke-test screenshot).
 - [ ] Paste live video/setup links into `pre-work-and-videos.md`.
 - [ ] Confirm the 2 panelists + moderator; share the panel guide (Teaching-Plan §6) with them.
 - [ ] Pre-run every project's setup yourself on a clean machine.
 
 ## Per-day setup
-- [ ] Big screen mirrors *your* Cursor. Increase font size (Cmd/Ctrl + `=`).
+- [ ] Big screen mirrors *your* Antigravity. Increase font size (Cmd/Ctrl + `=`).
 - [ ] Have the project pack open and a fresh terminal ready.
 - [ ] Keep `prompt-cheatsheet.md` and `CLAUDE.md.template` open in tabs to reference live.
 
@@ -23,9 +23,9 @@ Keep it light. Demo more than you lecture. Let silences happen while people try 
 |---|---|
 | `uvicorn: command not found` | Virtualenv not activated. `source .venv/bin/activate` then reinstall reqs. |
 | `/docs` page blank / connection refused | Server not running, or wrong folder. Run from `common-expense-tracker/`. |
-| Claude models greyed out in Cursor | Account/billing seat issue — fix before the session, not during. |
+| Claude models greyed out in Antigravity | Account/billing seat issue — fix before the session, not during. |
 | Participant overwhelmed by a huge AI diff | Teach "smallest change" + Plan mode; revert and ask again with tighter constraints. |
-| Notebook kernel errors (DS path) | `pip install -r requirements.txt` in the ds-path venv; select the right kernel in Cursor. |
+| Notebook kernel errors (DS path) | `pip install -r requirements.txt` in the ds-path venv; select the right kernel in Antigravity. |
 
 ## Day 2 path mentoring
 - One mentor per path (SWE / DS / QA), floating.

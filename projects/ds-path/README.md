@@ -12,7 +12,7 @@ python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
-Then open `churn_analysis.ipynb` **in Cursor** (it opens notebooks). Select the `.venv` Python as the kernel and run the first cell.
+Then open `churn_analysis.ipynb` **in Antigravity** (it opens notebooks). Select the `.venv` Python as the kernel and run the first cell.
 
 ## The dataset — `data/customers.csv` (300 rows)
 | column | meaning |

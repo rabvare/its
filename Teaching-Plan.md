@@ -19,7 +19,7 @@ A 2-day introductory bootcamp on using LLMs in your daily work (SWE · Data Scie
 3. Drive a real coding / analysis / testing task inside an AI-native IDE, and
 4. Talk confidently about their AI workflow in a job interview.
 
-**The tools we standardize on.** Cursor (IDE) + Claude as the model. Default daily model is Claude Sonnet 4.6; switch to Claude Opus 4.8 for hard planning, architecture, and debugging.
+**The tools we standardize on.** Antigravity (IDE) + Claude as the model. Default daily model is Claude Sonnet 4.6; switch to Claude Opus 4.8 for hard planning, architecture, and debugging.
 
 **The spine of the week.** One shared half-baked project — "PennyPilot," a personal expense tracker — that everyone gets running together, then each path extends through its own lens (SWE builds features, DS analyzes the data, QA tests it).
 
@@ -48,7 +48,7 @@ By the end of the week, a participant can:
 1. Explain in plain language how an LLM works, what a token / context window is, and why models hallucinate.
 2. Choose the right model and "mode" (normal vs. extended thinking) for a task.
 3. Write, iterate, and improve prompts using a repeatable structure.
-4. Use Cursor + Claude day-to-day: chat, inline edits, Plan mode, agent runs, and a CLAUDE.md / rules file.
+4. Use Antigravity + Claude day-to-day: chat, inline edits, Plan mode, agent runs, and a CLAUDE.md / rules file.
 5. Complete a real task end-to-end in their specialization with AI assistance.
 6. Articulate a personal "AI workflow" story for interviews.
 
@@ -56,7 +56,7 @@ By the end of the week, a participant can:
 
 ## **3. The two models we use (and when)**
 
-We standardize on Claude inside Cursor.
+We standardize on Claude inside Antigravity.
 
 **Claude Sonnet 4.6 — the default daily driver.** Use it for everyday coding, edits, explanations, tests, and quick Q&A. It's fast, strong, and cost-effective — the right default for 90% of work.
 
@@ -64,7 +64,7 @@ We standardize on Claude inside Cursor.
 
 **Extended thinking ("thinking mode").** Turn it on when the task needs multi-step reasoning — planning a change, debugging a confusing error, designing an approach. Leave it off for simple lookups and quick edits; it's slower and you don't need it. We teach this explicitly on Day 2.
 
-**Why Cursor?** It's an AI-native IDE that's friendly to beginners, works the same for SWE / DS / QA, and makes the AI workflow (chat, inline, Plan mode, rules files) visible and teachable. Everything we teach transfers to other tools (Claude Code, VS Code + Copilot, etc.).
+**Why Antigravity?** It's an AI-native IDE that's friendly to beginners, works the same for SWE / DS / QA, and makes the AI workflow (chat, inline, Plan mode, rules files) visible and teachable. Everything we teach transfers to other tools (Claude Code, VS Code + Copilot, etc.).
 
 ---
 
@@ -92,7 +92,7 @@ These are the canonical "watch this first" videos. Titles and creators are given
 
 See resources/SETUP.md for step-by-step. In short:
 
-- [ ]  Install Cursor (cursor.com).
+- [ ]  Install Antigravity (antigravity.google).
 - [ ]  Sign in and confirm Claude models are selectable (Sonnet 4.6 + Opus 4.8).
 - [ ]  Install Python 3.11+ and Git.
 - [ ]  Clone / download the bootcamp project pack (this folder).
@@ -130,7 +130,7 @@ Day 1 runs **90 minutes** (Mon July 6, 18:00–19:30 PDT). Day 2 runs **2 hours*
 
 **18:00–18:10 · Recap & goals for today** Everyone finishes the shared core, then goes deep in their path.
 
-**18:10–18:25 · Cursor & CLAUDE.md quick-start (everyone follows)** A fast, hands-on tour of the AI-native workflow: chat vs. inline edit vs. agent; selecting the model (Sonnet 4.6 default, Opus 4.8 for hard tasks); Plan mode; reading and accepting diffs; the extended-thinking toggle. Then live-write a simple CLAUDE.md from resources/CLAUDE.md.template ("I'm a beginner; explain changes; prefer small steps"). *This is the compressed version of the old standalone "Vibe Coding" day — adjust its depth to your cohort.*
+**18:10–18:25 · Antigravity & CLAUDE.md quick-start (everyone follows)** A fast, hands-on tour of the AI-native workflow: chat vs. inline edit vs. agent; selecting the model (Sonnet 4.6 default, Opus 4.8 for hard tasks); Plan mode; reading and accepting diffs; the extended-thinking toggle. Then live-write a simple CLAUDE.md from resources/CLAUDE.md.template ("I'm a beginner; explain changes; prefer small steps"). *This is the compressed version of the old standalone "Vibe Coding" day — adjust its depth to your cohort.*
 
 **18:25–18:50 · Finish the common core (together)** Complete the remaining must-have PennyPilot TODOs so everyone has a working baseline app.
 
@@ -234,7 +234,7 @@ Mentors give quick verbal feedback during share-back. Optionally, collect a one-
 ## **10. Notes, assumptions & things to confirm**
 
 - **Stack choice:** Python + FastAPI + pandas/pytest, because it's the common denominator across SWE / DS / QA and beginner-friendly. Swap if your cohort is JS-heavy.
-- **Model availability:** assumes Claude Sonnet 4.6 and Opus 4.8 are selectable in Cursor on the accounts you provide.
+- **Model availability:** assumes Claude Sonnet 4.6 and Opus 4.8 are selectable in Antigravity on the accounts you provide.
 - **Live links:** paste current video / setup URLs into pre-work-and-videos.md the week of.
 
 ## **11. Schedule**

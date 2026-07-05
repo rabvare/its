@@ -64,7 +64,7 @@ def list_transactions() -> list[dict]:
 #   - INSERT INTO transactions (date, category, merchant, amount, type)
 #       VALUES (?, ?, ?, ?, ?)
 #   - `cursor.lastrowid` gives you the new id.
-# Try this prompt in Cursor (Plan mode first):
+# Try this prompt in Antigravity (Plan mode first):
 #   "Implement create_transaction in backend/main.py. Insert the TransactionIn
 #    fields into the transactions table, return the created Transaction with its
 #    new id and status code 201. Show me a plan, then the code. Don't change the

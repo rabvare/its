@@ -4,7 +4,7 @@ A **2-day introductory bootcamp** teaching new grads, job-seekers, and career-ch
 **SWE / Data Science / QA**) how to use **LLMs in their daily work** — and how to talk about it in interviews.
 
 **When:** Mon July 6 & Thu July 9, 2026 · **Format:** Online, facilitator-led
-**Tools we standardize on:** **Cursor** (IDE) + **Claude** (default **Sonnet 4.6**, **Opus 4.8** for hard tasks).
+**Tools we standardize on:** **Antigravity** (IDE) + **Claude** (default **Sonnet 4.6**, **Opus 4.8** for hard tasks).
 **Vibe:** light and hands-on. Not an intense bootcamp.
 
 ---
@@ -18,7 +18,7 @@ A **2-day introductory bootcamp** teaching new grads, job-seekers, and career-ch
 | Day | When | Theme | What happens |
 |---|---|---|---|
 | **Day 1** | Mon July 6 · 18:00–19:30 PDT | AI Fundamentals & Prompt Engineering | How LLMs work, prompting, **+ a panel** with 2 senior engineers |
-| **Day 2** | Thu July 9 · 18:00–20:00 PDT | Hands-on with AI Tools | A quick Cursor + Claude warm-up, get the shared app running, then split into **SWE / DS / QA** paths |
+| **Day 2** | Thu July 9 · 18:00–20:00 PDT | Hands-on with AI Tools | A quick Antigravity + Claude warm-up, get the shared app running, then split into **SWE / DS / QA** paths |
 
 ## 🧩 The projects — *one app, three lenses*
 Everyone gets **PennyPilot** (an expense tracker) running, then extends it in their specialty.

@@ -2,8 +2,8 @@
 
 Should take ~20–30 minutes. If you get stuck, post the error in the channel — we'd rather fix it before Day 1 than during it.
 
-## 1. Install Cursor (our IDE)
-- Download from **https://cursor.com** and install.
+## 1. Install Antigravity (our IDE)
+- Download from **https://antigravity.google** and install.
 - Open it, create/sign in to an account.
 - Open **Settings → Models** and confirm you can select **Claude Sonnet 4.6** and **Claude Opus 4.8**.
   - If you don't see them, tell a facilitator — you may need to be added to the bootcamp's billing/seat.
@@ -26,7 +26,7 @@ git clone https://github.com/osozero/it-society-bootcamp-ai-week.git
 cd it-society-bootcamp-ai-week
 ```
 
-Open this folder in Cursor (**File → Open Folder**).
+Open this folder in Antigravity (**File → Open Folder**).
 
 ## 4. Smoke test (proves your environment works)
 Open a terminal **inside** `projects/common-expense-tracker` and run:

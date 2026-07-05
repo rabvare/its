@@ -44,7 +44,7 @@ Each TODO in `backend/main.py` has a goal, hints, and a starter prompt.
 ## How to work through a TODO (the loop we teach)
 
 1. **Open `backend/main.py`** and read the TODO you're tackling.
-2. **Open Cursor chat, select Claude (Sonnet 4.6).** Turn on **Plan mode** for non-trivial changes.
+2. **Open Antigravity chat, select Claude (Sonnet 4.6).** Turn on **Plan mode** for non-trivial changes.
 3. **Paste the starter prompt** from the TODO comment. Ask for a *plan first*.
 4. **Read the plan**, then let it write the code. **Review the diff** before accepting.
 5. **Run the server** and test in `/docs` (or the web UI).
