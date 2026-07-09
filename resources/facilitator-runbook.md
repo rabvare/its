@@ -26,7 +26,7 @@ Keep it light. Demo more than you lecture. Let silences happen while people try 
 | Claude models greyed out in Antigravity | Account/billing seat issue — fix before the session, not during. |
 | Participant overwhelmed by a huge AI diff | Teach "smallest change" + Plan mode; revert and ask again with tighter constraints. |
 | Notebook kernel errors (DS path) | `pip install -r requirements.txt` in the ds-path venv; select the right kernel in Antigravity. |
-| macOS: `Symbol not found: _XML_...` / `pyexpat` crash on `venv` or `pip` | Broken Homebrew Python ↔ libexpat (often after `brew upgrade`). `brew reinstall expat python@3.13` (match their version), **or** install Python 3.12 from python.org. Then `rm -rf .venv && python3 -m venv .venv` and reinstall. Full steps: `SETUP.md → Troubleshooting`. |
+| macOS: `Symbol not found: _XML_...` / `pyexpat` crash on `venv` or `pip` | Broken Homebrew Python ↔ libexpat (often after `brew upgrade`). `brew reinstall expat python@3.13`, **or** install Python 3.12 from python.org; then `rm -rf .venv && python3 -m venv .venv` and reinstall. If still broken, prefix the venv/pip/uvicorn commands with `DYLD_LIBRARY_PATH=/opt/homebrew/opt/expat/lib`. Or have them paste the error into Claude and follow `SETUP.md → Troubleshooting`. Full steps there. |
 
 ## Day 2 path mentoring
 - One mentor per path (SWE / DS / QA), floating.

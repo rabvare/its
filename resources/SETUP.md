@@ -78,3 +78,18 @@ source .venv/bin/activate
 python -c "import pyexpat; print('pyexpat ok')"   # should print: pyexpat ok
 pip install -r backend/requirements.txt
 ```
+
+**Option C — reinstall, then force Homebrew's `libexpat` at runtime** (worked for a participant when Option A alone didn't): point the dynamic loader at Homebrew's newer `libexpat` while creating the venv:
+```bash
+brew reinstall expat python@3.13
+cd projects/common-expense-tracker
+rm -rf .venv
+DYLD_LIBRARY_PATH=/opt/homebrew/opt/expat/lib python3.13 -m venv .venv
+source .venv/bin/activate
+python -c "import pyexpat; print('pyexpat ok')"   # should print: pyexpat ok
+pip install -r backend/requirements.txt
+```
+> If a later command (the `pip install`, or running the app with `uvicorn`) shows the same error, prefix it with the same `DYLD_LIBRARY_PATH=/opt/homebrew/opt/expat/lib …`, or run `export DYLD_LIBRARY_PATH=/opt/homebrew/opt/expat/lib` once so it applies to the whole terminal session.
+
+### Stuck on any of the above?
+Paste the **full error** into **Claude (or any AI assistant)** and ask it to walk you through the fix — you can even point it at this `SETUP.md` (*"follow the troubleshooting steps in this file and fix my error"*) and it will apply the right ones for your machine. Debugging your own environment with AI is a perfectly good use of it — it's exactly the kind of thing you'll do all week.
