@@ -45,3 +45,36 @@ Stop the server with **Ctrl+C**.
 
 ## 5. Watch the two golden videos
 See `pre-work-and-videos.md`. ~1.5 hours total. Required before Day 1.
+
+---
+
+## Troubleshooting
+
+### macOS: `pyexpat` / "Symbol not found" when creating the venv or installing
+If `python3 -m venv` or `pip install` crashes with a traceback that ends in something like:
+
+```
+ImportError: dlopen(.../pyexpat.cpython-3xx-darwin.so): Symbol not found: _XML_SetAllocTrackerActivationThreshold
+  Expected in: /usr/lib/libexpat.1.dylib
+```
+
+your **Homebrew Python and its `libexpat` are mismatched** (common after a `brew upgrade`). It's a problem with your Python install, not the project — every install would fail the same way. Fix Python, then rebuild the venv:
+
+**Option A — repair Homebrew Python** (use the version in your error, e.g. `python@3.13` or `python@3.12`):
+```bash
+brew update
+brew reinstall expat
+brew reinstall python@3.13
+```
+
+**Option B — sidestep Homebrew (most reliable):** install **Python 3.12 from https://www.python.org/downloads/** — the official installer is self-contained and doesn't depend on Homebrew's libexpat.
+
+Then rebuild the environment — the half-created `.venv` is broken and must be recreated:
+```bash
+cd projects/common-expense-tracker
+rm -rf .venv
+python3 -m venv .venv
+source .venv/bin/activate
+python -c "import pyexpat; print('pyexpat ok')"   # should print: pyexpat ok
+pip install -r backend/requirements.txt
+```
