@@ -128,23 +128,29 @@ Day 1 runs **90 minutes** (Mon July 6, 18:00–19:30 PDT). Day 2 runs **2 hours*
 
 *Theme: Do real work in your role, with AI.*
 
-**18:00–18:10 · Recap & goals for today** Everyone finishes the shared core, then goes deep in their path.
+The common session is built around **five "AI moves"** — different ways to use AI, not just "write my code." Full details + the planted-bug answer key: `projects/common-expense-tracker/README.md` and `_FACILITATOR_ANSWER_KEY.md`.
 
-**18:10–18:25 · Antigravity & CLAUDE.md quick-start (everyone follows)** A fast, hands-on tour of the AI-native workflow: chat vs. inline edit vs. agent; selecting the model (Sonnet 4.6 default, Opus 4.8 for hard tasks); Plan mode; reading and accepting diffs; the extended-thinking toggle. Then live-write a simple CLAUDE.md from resources/CLAUDE.md.template ("I'm a beginner; explain changes; prefer small steps"). *This is the compressed version of the old standalone "Vibe Coding" day — adjust its depth to your cohort.*
+**18:00–18:07 · Recap & goals for today** Frame the day as *a day in a new codebase*: understand → build → test → debug, then go deep in your path.
 
-**18:25–18:50 · Finish the common core (together)** Complete the remaining must-have PennyPilot TODOs so everyone has a working baseline app.
+**18:07–18:17 · Antigravity & CLAUDE.md quick-start (everyone follows)** A fast tour of the AI-native workflow: chat vs. inline edit vs. agent; selecting the model (Sonnet 4.6 default, Opus 4.8 for hard tasks); Plan mode; reading and accepting diffs; the extended-thinking toggle. Live-write a simple CLAUDE.md from resources/CLAUDE.md.template.
 
-**18:50–18:55 · Break**
+**18:17–18:29 · Move 0 — Understand the codebase (everyone)** Point AI at PennyPilot: summarize it + the tech stack, trace the request flow, draw the call flow (Mermaid), find the unfinished TODOs. Stress: **verify the summary against the real files** — AI can describe code that isn't there.
 
-**18:55–19:40 · Split into paths (mentor per path)** Participants open their path's starter project and work through it with AI. Mentors float between participants.
+**18:29–19:00 · Moves 1 + 2 — Build each TODO, then test it with AI** For each TODO: build with Plan mode (Move 1), then have AI write & run a `pytest` test (Move 2). **TODO #3 (`/summary`) hides a gotcha** (income leaking into the per-category breakdown) that a good AI-written test catches — the payoff of "don't trust, verify." *(Answer key has the details.)*
 
-- **SWE** → projects/swe-path (build new features on PennyPilot)
+**19:00–19:05 · Break**
+
+**19:05–19:20 · Move 3 — Debug from a log (everyone)** Users report `GET /transactions/{id}` sometimes 500s. Participants get 60 seconds to find it by hand in `logs/pennypilot.log` (~680 noisy lines with decoy warnings/errors), fail, then hand the log to AI → root cause + file/line → fix (404) → reproduce → add a regression test.
+
+**19:20–19:50 · Split into paths (mentor per path)** Participants open their path's starter project and work through it with AI. Mentors float between participants.
+
+- **SWE** → projects/swe-path (build features on PennyPilot **+ Move 4: review a teammate's PR** in `swe-path/review/`)
 - **Data Science** → projects/ds-path (clean + analyze + model the customers dataset)
 - **QA** → projects/qa-path (write tests, find the seeded bugs)
 
-**19:40–19:55 · Share-back / mini-demos** A few volunteers per path show what they built and how they prompted. This rehearses the interview story.
+**19:50–19:57 · Share-back / mini-demos** A few volunteers per path show what they built and how they prompted. This rehearses the interview story.
 
-**19:55–20:00 · Close the week** Recap outcomes, point to "keep going" resources, collect feedback.
+**19:57–20:00 · Close the week** Recap outcomes, point to "keep going" resources, collect feedback.
 
 *Day 2 takeaways:* a finished, demoable artifact in their specialization, plus a spoken, interview-ready AI-workflow story.
 
@@ -191,11 +197,11 @@ All projects live in projects/. Each has its own README with goals, setup, the e
 
 ### **7.1 common-expense-tracker — "PennyPilot"**
 
-A tiny personal expense tracker: FastAPI backend + SQLite + a minimal HTML/JS frontend, seeded from data/transactions.csv. It's intentionally incomplete: one endpoint works, several are left as clearly marked TODOs. Participants use Plan mode + Claude to implement them, review the diffs, and run the app. It's introduced and built on Day 2.
+A tiny personal expense tracker: FastAPI backend + SQLite + a minimal HTML/JS frontend, seeded from data/transactions.csv. It's intentionally incomplete: some endpoints work, several are TODOs. But it's more than a fill-in-the-blanks exercise — the common session runs it through **five AI moves** (understand a new codebase → build → test your own change → debug a bug from a huge noisy log → review a teammate's PR). Two gotchas are planted (an income-leak in `/summary` that AI-written tests catch, and a buried 500 in the log) — see `_FACILITATOR_ANSWER_KEY.md`.
 
 ### **7.2 swe-path — Build features on PennyPilot**
 
-A half-baked feature spec + stub endpoints (# TODO) to extend the tracker: budgets per category, a monthly summary endpoint, and input validation. Participants scope with Plan mode, implement with Claude, and verify by running the app.
+A half-baked feature spec + stub endpoints (# TODO) to extend the tracker: budgets per category, a monthly summary endpoint, and input validation. Participants scope with Plan mode, implement with Claude, and verify by running the app. Also home to **Move 4 — review a teammate's PR** (`swe-path/review/summary_proposal.py`), a deliberately flawed `/summary` for practicing AI-assisted code review + human judgment.
 
 ### **7.3 ds-path — Analyze & model a customers dataset**
 

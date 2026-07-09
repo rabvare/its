@@ -56,6 +56,26 @@ def list_transactions() -> list[dict]:
 
 
 # ---------------------------------------------------------------------------
+# 🐞 MOVE 3 (debug from a log): fetch ONE transaction by id.
+# This endpoint is already SHIPPED and looks fine — but users report it
+# sometimes returns a 500. A real production log is waiting for you in
+# `logs/pennypilot.log`. Don't just read this code: practice finding the
+# problem from the (large, noisy) log with AI, then fix + verify it.
+# ---------------------------------------------------------------------------
+@app.get("/transactions/{tx_id}", response_model=Transaction)
+def get_transaction(tx_id: int) -> dict:
+    """Return a single transaction by its id."""
+    conn = get_connection()
+    rows = conn.execute(
+        "SELECT id, date, category, merchant, amount, type "
+        "FROM transactions WHERE id = ?",
+        (tx_id,),
+    ).fetchall()
+    conn.close()
+    return dict(rows[0])  # ⚠️ assumes a row was found
+
+
+# ---------------------------------------------------------------------------
 # 🔧 TODO #1: create a transaction
 # Goal: insert the posted transaction into the database and return it
 #       (including its new `id`) with HTTP 201.
@@ -88,15 +108,23 @@ def delete_transaction(tx_id: int) -> dict:
 
 # ---------------------------------------------------------------------------
 # 🔧 TODO #3: spending summary
-# Goal: return total income, total expenses, net balance, and a breakdown of
-#       total spend per category. Example shape:
+# Goal: return total income, total expenses, net balance, and a per-category
+#       breakdown of SPENDING ONLY. Exact shape:
 #   {
-#     "income": 4900.0,
-#     "expenses": -2310.5,
-#     "net": 2589.5,
-#     "by_category": {"Groceries": -540.2, "Dining": -180.0, ...}
+#     "income": 4900.00,      # sum of amounts where type == "income"
+#     "expenses": -2310.50,   # sum of amounts where type == "expense" (negative)
+#     "net": 2589.50,         # income + expenses
+#     "by_category": {        # EXPENSES ONLY — income must NOT appear here
+#       "Groceries": -540.20, "Dining": -180.00, ...
+#     }
 #   }
+# Note: `by_category` is a *spending* breakdown. Income (a payroll deposit, a
+#       refund, an insurance reimbursement) must NOT show up as a category and
+#       must NOT inflate a category that also has expenses.
 # Hint: a `GROUP BY category` query makes the breakdown easy.
+# ➡️ MOVE 2: once it works, ask AI to WRITE pytest TESTS for /summary from the
+#    spec above and RUN them (see the tests/ folder). A good test checks that
+#    by_category holds expenses only — watch what those tests catch.
 # ---------------------------------------------------------------------------
 @app.get("/summary")
 def summary() -> dict:

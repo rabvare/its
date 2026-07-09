@@ -31,6 +31,16 @@ Let users set a monthly budget for a category and see how they're tracking again
 - Reject empty `category`/`merchant`.
 - Do it with Pydantic validators in `models.py`.
 
+### Move 4 — Review a teammate's change (AI as reviewer)
+A teammate opened a PR adding a `/summary` endpoint: `review/summary_proposal.py`.
+It runs and looks reasonable — **don't merge it as-is.**
+- Use AI to **review it** for correctness *and* security: *"Review this PR. amounts
+  are negative for expenses, positive for income; by_category should be spending
+  only. List concrete issues with severity."*
+- Then use **your judgment**: some AI findings are real bugs, some are nitpicks —
+  and it might miss one. Decide what actually blocks the PR and write the review.
+- The lesson: AI is a strong *first-pass* reviewer, but you own the call.
+
 ---
 
 ## How to drive it (starter prompts)

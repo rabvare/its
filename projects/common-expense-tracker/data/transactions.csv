@@ -84,3 +84,4 @@ id,date,category,merchant,amount,type
 83,2026-05-28,Dining,Pizza Place,-51.35,expense
 84,2026-05-29,Entertainment,Netflix,-35.39,expense
 85,2026-05-29,Entertainment,Cinema,-47.0,expense
+86,2026-04-20,Health,Insurance Reimbursement,60.0,income
